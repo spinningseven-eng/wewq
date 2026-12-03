@@ -10,7 +10,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent {
             WewqTheme {
-                WewqApp() // Вызываем наш вынесенный экран
+                WewqApp() 
             }
         }
     }
