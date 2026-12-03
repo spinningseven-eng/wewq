@@ -25,7 +25,6 @@ fun WewqApp() {
         topBar = {
             TabRow(
                 selectedTabIndex = selectedTab,
-                // Цвета теперь берутся из темы
                 containerColor = MaterialTheme.colorScheme.surface,
                 contentColor = MaterialTheme.colorScheme.secondary
             ) {
