@@ -3,7 +3,7 @@ package com.example.wewq
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.systemBarsPadding // <--- Добавь этот импорт
+import androidx.compose.foundation.layout.systemBarsPadding 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Tab
@@ -23,7 +23,6 @@ fun WewqApp() {
     val tabs = listOf("Ур. 1: Инверсия", "Ур. 2: Сдвиги", "Ур. 3: Логика")
 
     Scaffold(
-        // Добавляем systemBarsPadding() к Scaffold, чтобы весь контент отодвинулся от краев экрана
         modifier = Modifier.systemBarsPadding(),
         topBar = {
             TabRow(
